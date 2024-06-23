@@ -8,6 +8,7 @@ REST API형 서버로 객체지향적 설계 및 테스트코드, 대용량 트�
 - [kakao Oven](https://ovenapp.io/view/PNiE2344UWE473O7UH80uKlDJ0oJvgKa/b7I3K)
 
 ## Usecase
+- [Usecase 바로가기](https://github.com/f-lab-edu/recipe-sns/wiki/Usecase)
 
 ## API 스펙
 
