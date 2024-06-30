@@ -13,3 +13,5 @@ REST API형 서버로 객체지향적 설계 및 테스트코드, 대용량 트�
 ## API 스펙
 - [API 스펙 바로가기](https://github.com/f-lab-edu/recipe-sns/wiki/API-%EC%8A%A4%ED%8E%99)
 
+## 도메인 설계
+- [도메인 설계 바로가기](https://github.com/f-lab-edu/recipe-sns/wiki/API-%EC%8A%A4%ED%8E%99)
