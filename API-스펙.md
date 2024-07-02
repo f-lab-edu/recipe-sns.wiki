@@ -13,6 +13,25 @@
 
 ## 게시물 API
 
+### 게시물 리스트 조회 API
+GET /posts
+#### Response Body
+#### HTTP 200
+| 속성 | 타입 | 설명 |
+|-------|-------|-------|
+| posts   | Array(Obejct)   | 게시물 리스트 배열 |
+
+posts: array(object)
+| 속성 | 타입 | 설명 |
+|-------|-------|-------|
+|id   | long   | 게시물 id 값 |
+| food Name   |String   | 음식 이름 |
+| foodSize   | Integer   | 1회 제공량 |
+| carbohydrate   | double   | 탄수화물량 |
+| protein   | double   | 단백질량 |
+| fat   | double   | 지방량 |
+| calorie   | double   | 칼로리 |
+
 ## 음식 API
 
 ### 음식 리스트 조회 API
